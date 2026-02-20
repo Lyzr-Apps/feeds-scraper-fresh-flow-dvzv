@@ -1,0 +1,44 @@
+{
+  "agent_name": "Contact Extractor Agent",
+  "agent_id": "69984cdb3f366d1badd7c2e7",
+  "description": "For each discovered company, researches LinkedIn profiles and company websites to extract founder/CEO name and email plus 2 additional decision-makers with names, titles, and emails",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "company_contacts": [
+      {
+        "company_name": "string",
+        "founder_name": "string",
+        "founder_title": "string",
+        "founder_email": "string",
+        "contact2_name": "string",
+        "contact2_title": "string",
+        "contact2_email": "string",
+        "contact3_name": "string",
+        "contact3_title": "string",
+        "contact3_email": "string"
+      }
+    ],
+    "total_contacts_found": "number",
+    "extraction_summary": "string"
+  },
+  "example_response": {
+    "company_contacts": [
+      {
+        "company_name": "sample string",
+        "founder_name": "sample string",
+        "founder_title": "sample string",
+        "founder_email": "sample string",
+        "contact2_name": "sample string",
+        "contact2_title": "sample string",
+        "contact2_email": "sample string",
+        "contact3_name": "sample string",
+        "contact3_title": "sample string",
+        "contact3_email": "sample string"
+      }
+    ],
+    "total_contacts_found": 0,
+    "extraction_summary": "sample string"
+  }
+}

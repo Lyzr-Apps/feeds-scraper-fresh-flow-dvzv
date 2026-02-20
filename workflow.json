@@ -1,0 +1,79 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Search Criteria",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Contact Discovery Manager",
+        "nodeCategory": "agent",
+        "agent_id": "69984cf0abeadbdc8c20f5b4",
+        "agent_name": "Contact Discovery Manager",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1,
+        "file_output": true,
+        "managed_agents": [
+          "69984cda049c95cb34990794",
+          "69984cdb3f366d1badd7c2e7",
+          "69984cdb155b7b746277f25c"
+        ]
+      },
+      {
+        "id": "company_finder",
+        "type": "Agent",
+        "label": "Company Finder Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69984cda049c95cb34990794",
+        "agent_name": "Company Finder Agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "id": "contact_extractor",
+        "type": "Agent",
+        "label": "Contact Extractor Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69984cdb3f366d1badd7c2e7",
+        "agent_name": "Contact Extractor Agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "id": "email_verifier",
+        "type": "Agent",
+        "label": "Email Verifier Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69984cdb155b7b746277f25c",
+        "agent_name": "Email Verifier Agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.1,
+        "top_p": 1
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Results Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "company_finder" },
+      { "source": "manager_agent", "target": "contact_extractor" },
+      { "source": "manager_agent", "target": "email_verifier" },
+      { "source": "manager_agent", "target": "output_node" }
+    ]
+  }
+}

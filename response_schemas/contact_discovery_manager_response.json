@@ -1,0 +1,72 @@
+{
+  "agent_name": "Contact Discovery Manager",
+  "agent_id": "69984cf0abeadbdc8c20f5b4",
+  "description": "Coordinates the full contact discovery workflow -- routes search criteria to sub-agents, aggregates company + contact + verification results into a unified structured output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "results": [
+      {
+        "company_name": "string",
+        "industry": "string",
+        "location": "string",
+        "employee_count": "string",
+        "website": "string",
+        "founder_name": "string",
+        "founder_title": "string",
+        "founder_email": "string",
+        "contact2_name": "string",
+        "contact2_title": "string",
+        "contact2_email": "string",
+        "contact3_name": "string",
+        "contact3_title": "string",
+        "contact3_email": "string",
+        "confidence_score": "string",
+        "verification_notes": "string"
+      }
+    ],
+    "total_companies": "number",
+    "total_contacts": "number",
+    "high_confidence_count": "number",
+    "medium_confidence_count": "number",
+    "low_confidence_count": "number",
+    "search_summary": "string"
+  },
+  "example_response": {
+    "results": [
+      {
+        "company_name": "sample string",
+        "industry": "sample string",
+        "location": "sample string",
+        "employee_count": "sample string",
+        "website": "sample string",
+        "founder_name": "sample string",
+        "founder_title": "sample string",
+        "founder_email": "sample string",
+        "contact2_name": "sample string",
+        "contact2_title": "sample string",
+        "contact2_email": "sample string",
+        "contact3_name": "sample string",
+        "contact3_title": "sample string",
+        "contact3_email": "sample string",
+        "confidence_score": "sample string",
+        "verification_notes": "sample string"
+      }
+    ],
+    "total_companies": 0,
+    "total_contacts": 0,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 0,
+    "low_confidence_count": 0,
+    "search_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

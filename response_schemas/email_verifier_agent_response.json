@@ -1,0 +1,40 @@
+{
+  "agent_name": "Email Verifier Agent",
+  "agent_id": "69984cdb155b7b746277f25c",
+  "description": "Evaluates extracted emails for deliverability likelihood using publicly available signals, assigns confidence scores (High/Medium/Low), and flags entries where email was not found",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "verified_contacts": [
+      {
+        "company_name": "string",
+        "contact_name": "string",
+        "contact_title": "string",
+        "email": "string",
+        "confidence_score": "string",
+        "verification_notes": "string"
+      }
+    ],
+    "high_confidence_count": "number",
+    "medium_confidence_count": "number",
+    "low_confidence_count": "number",
+    "verification_summary": "string"
+  },
+  "example_response": {
+    "verified_contacts": [
+      {
+        "company_name": "sample string",
+        "contact_name": "sample string",
+        "contact_title": "sample string",
+        "email": "sample string",
+        "confidence_score": "sample string",
+        "verification_notes": "sample string"
+      }
+    ],
+    "high_confidence_count": 0,
+    "medium_confidence_count": 0,
+    "low_confidence_count": 0,
+    "verification_summary": "sample string"
+  }
+}

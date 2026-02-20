@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "manager_agent": {
+      "agent_id": "69984cf0abeadbdc8c20f5b4",
+      "name": "Contact Discovery Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": true,
+      "is_manager": true,
+      "managed_agents": [
+        "69984cda049c95cb34990794",
+        "69984cdb3f366d1badd7c2e7",
+        "69984cdb155b7b746277f25c"
+      ]
+    },
+    "company_finder": {
+      "agent_id": "69984cda049c95cb34990794",
+      "name": "Company Finder Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "is_manager": false
+    },
+    "contact_extractor": {
+      "agent_id": "69984cdb3f366d1badd7c2e7",
+      "name": "Contact Extractor Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "is_manager": false
+    },
+    "email_verifier": {
+      "agent_id": "69984cdb155b7b746277f25c",
+      "name": "Email Verifier Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.1,
+      "top_p": 1,
+      "file_output": false,
+      "is_manager": false
+    }
+  },
+  "primary_agent_id": "69984cf0abeadbdc8c20f5b4",
+  "rag_ids": [],
+  "schedule_ids": []
+}

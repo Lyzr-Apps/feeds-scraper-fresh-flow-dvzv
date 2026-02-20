@@ -1,0 +1,38 @@
+{
+  "agent_name": "Company Finder Agent",
+  "agent_id": "69984cda049c95cb34990794",
+  "description": "Searches web for companies matching the user's industry, location, company size, and revenue filters using business registries and directories",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "companies": [
+      {
+        "company_name": "string",
+        "industry": "string",
+        "location": "string",
+        "employee_count": "string",
+        "revenue_range": "string",
+        "website": "string",
+        "description": "string"
+      }
+    ],
+    "total_found": "number",
+    "search_summary": "string"
+  },
+  "example_response": {
+    "companies": [
+      {
+        "company_name": "sample string",
+        "industry": "sample string",
+        "location": "sample string",
+        "employee_count": "sample string",
+        "revenue_range": "sample string",
+        "website": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "total_found": 0,
+    "search_summary": "sample string"
+  }
+}
