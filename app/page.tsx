@@ -2,7 +2,7 @@
 
 import React, { useState, useCallback, useMemo, useRef } from 'react'
 import { callAIAgent, AIAgentResponse } from '@/lib/aiAgent'
-import { FiSearch, FiFilter, FiDownload, FiX, FiChevronDown, FiChevronUp, FiArrowLeft, FiExternalLink, FiMail, FiUser, FiUsers, FiMapPin, FiBriefcase, FiGlobe, FiRefreshCw, FiAlertCircle, FiCheckCircle, FiMinusCircle } from 'react-icons/fi'
+import { FiSearch, FiFilter, FiDownload, FiX, FiChevronDown, FiChevronUp, FiArrowLeft, FiMail, FiUser, FiUsers, FiMapPin, FiBriefcase, FiGlobe, FiRefreshCw, FiAlertCircle, FiCheckCircle, FiMinusCircle } from 'react-icons/fi'
 import { HiOutlineOfficeBuilding } from 'react-icons/hi'
 import { BiBuildings } from 'react-icons/bi'
 
